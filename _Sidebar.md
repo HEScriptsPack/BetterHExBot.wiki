@@ -1,3 +1,10 @@
 # Custom Rules of the Webcrawler
-- 1
-- 2
+- [clean_logs_disabled()](https://github.com/R34P3R5/BetterHExBot/wiki/clean_logs_disabled())
+- [clean_logs_just_after_installing()](https://github.com/R34P3R5/BetterHExBot/wiki/clean_logs_just_after_installing())
+- [leave_signature()](https://github.com/R34P3R5/BetterHExBot/wiki/leave_signature())
+- [MB(), GB(), MBits()](https://github.com/R34P3R5/BetterHExBot/wiki/MB(),-GB(),-MBits())
+- [print()](https://github.com/R34P3R5/BetterHExBot/wiki/print())
+- [seconds_limit()](https://github.com/R34P3R5/BetterHExBot/wiki/seconds_limit())
+- [softwares()](https://github.com/R34P3R5/BetterHExBot/wiki/softwares())
+- [stop()](https://github.com/R34P3R5/BetterHExBot/wiki/stop())
+- [upload()](https://github.com/R34P3R5/BetterHExBot/wiki/upload())
