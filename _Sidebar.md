@@ -8,4 +8,4 @@
   - [softwares()](https://github.com/R34P3R5/BetterHExBot/wiki/softwares())
   - [stop()](https://github.com/R34P3R5/BetterHExBot/wiki/stop())
   - [upload()](https://github.com/R34P3R5/BetterHExBot/wiki/upload())
-- ## Examples
+- ## Example Scripts
