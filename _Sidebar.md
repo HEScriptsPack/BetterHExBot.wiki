@@ -1,2 +1,3 @@
-# Functions of the Webcrawler
-- Lol
+# Custom Rules of the Webcrawler
+- 1
+- 2
