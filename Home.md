@@ -1,1 +1,1 @@
-Welcome to the BetterHExBot wiki!
+# Welcome to the BetterHExBot wiki!
