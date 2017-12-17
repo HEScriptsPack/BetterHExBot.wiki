@@ -1,0 +1,1 @@
+It disable the logs cleaning.
