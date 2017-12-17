@@ -1,7 +1,6 @@
-# How to download/install the bot
-## Download
+# Download
 Press the button 'Clone or download' and click over 'Download ZIP'
-## Install
+# Install
 Go to chrome:extension/ 
 - Check 'Developer mode' checkbox 
 - Click over 'Load unpacked extension…' button 
