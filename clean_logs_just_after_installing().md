@@ -1,0 +1,1 @@
+It tells the bot to clean the logs not just after the upload. But just before installing.
